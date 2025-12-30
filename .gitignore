@@ -1,0 +1,28 @@
+# Claude Code files
+/.claude
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+kakuro
+kakuro.exe
+
+# Test files
+test_*.kak
+*_solution.kak
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.swp
+*~
